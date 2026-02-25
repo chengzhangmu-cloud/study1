@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: python-code-ai
+created: 2026-02-23T15:24:00+08:00
